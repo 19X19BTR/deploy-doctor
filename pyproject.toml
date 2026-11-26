@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deploy-doctor"
+version = "1.0.0"
+description = "交付前环境自检：部署到客户机器之前，一条命令查出内存/端口/DNS/权限等 13 项环境问题"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "唐瑞 (Tang Rui)" }]
+keywords = ["deployment", "environment-check", "fde", "it-ops", "troubleshooting", "preflight"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+deploy-doctor = "deploy_doctor.cli:main"
+
+[tool.setuptools]
+packages = ["deploy_doctor"]
