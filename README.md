@@ -79,6 +79,16 @@ python -m deploy_doctor --quiet
 python -m deploy_doctor --ports 8080 --quiet || { echo "环境不合格，停止部署"; exit 1; }
 ```
 
+## 最小示例
+
+[`examples/`](examples/) 里有一个最小可跑示例：改 `examples/minimal.env` 的端口和磁盘路径，然后
+
+```bash
+bash examples/minimal.sh
+```
+
+会在 `examples/out/` 生成 Markdown + JSON 报告，退出码还能直接当部署闸门用。
+
 ## 三条设计取舍
 
 1. **只读**：不装包、不改防火墙、不动 SELinux。客户的机器你不该随手改，工具只负责"告诉你哪儿不对"。
