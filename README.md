@@ -1,5 +1,7 @@
 # 交付前环境自检（deploy-doctor）
 
+[![CI](https://github.com/19X19BTR/deploy-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/19X19BTR/deploy-doctor/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 到客户现场部署，最耗时间的事通常不是装软件，而是**发现环境跟文档里写的不一样**：内存只有 1G、8080 端口被老系统占着、SELinux 是 Enforcing、DNS 解析不了外网、`curl` 都没装。
 
 这个工具就是到场第一件事：一条命令出体检报告，把「能不能部署」变成一张表。
